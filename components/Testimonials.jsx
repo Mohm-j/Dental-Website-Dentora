@@ -1,0 +1,75 @@
+"use client";
+import { testimonialsItems } from "@/data/data";
+import { RiArrowLeftLine, RiArrowRightLine } from "@remixicon/react";
+import Image from "next/image";
+
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
+import { Navigation } from "swiper/modules";
+
+const Testimonials = () => {
+  return (
+    <div className="container">
+      {/* title */}
+      <div className="max-w-2xl space-y-2">
+        <p className="subtitle">Testimonials</p>
+        <h2 className="title">Hear from Our 1,000+ Happy Patients</h2>
+        <p className="mt-3">
+          Lorem ipsum dolor sit amet consectetur. Amet platea egestas aliquam
+          habitant. Hac
+        </p>
+      </div>
+      {/* wrapper */}
+      <Swiper
+        spaceBetween={20}
+        modules={[Navigation]}
+        navigation={{
+          prevEl: ".prev-btn",
+          nextEl: ".next-btn",
+        }}
+        loop
+        breakpoints={{
+          768: {
+            slidesPerView: 2,
+          },
+        }}
+        className="mt-11"
+      >
+        {testimonialsItems.map((i) => (
+          // card
+          <SwiperSlide
+            key={i.id}
+            className="border-primary-200 flex flex-col items-start gap-5 overflow-hidden rounded-md border p-5 sm:flex-row"
+          >
+            {/* img */}
+            <div className="max-w-max shrink-0">
+              <Image
+                src={i.img}
+                alt={i.author}
+                width={95}
+                height={95}
+                className="ring-primary-600 size-16 rounded-full ring-3"
+              />
+            </div>
+            {/* content */}
+            <div className="space-y-4">
+              <p>{i.text}</p>
+              <p className="card-title">{i.author}</p>
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+      {/* navigation */}
+      <div className="mt-11 flex items-center justify-center gap-2.5 lg:mt-16">
+        <button className="bg-primary-600 hover:bg-primary-700 border-primary-800 focus:bg-primary-700 prev-btn flex size-10 items-center justify-center rounded-full border text-white transition-colors">
+          <RiArrowLeftLine />
+        </button>
+        <button className="bg-primary-600 hover:bg-primary-700 border-primary-800 focus:bg-primary-700 next-btn flex size-10 items-center justify-center rounded-full border text-white transition-colors">
+          <RiArrowRightLine />
+        </button>
+      </div>
+    </div>
+  );
+};
+
+export default Testimonials;
