@@ -2,6 +2,19 @@
 
 Dentora is a modern dental clinic website built with Next.js and React. It showcases a polished multi-page experience for a dental practice, including a homepage, about page, services page, blog section, contact page, FAQs, testimonials, and a responsive navigation system.
 
+## Live Demo
+
+[View the Live Website](https://dental-website-dentora.vercel.app/)
+
+## Screenshot
+
+![Dentora website preview](public/Screenshot.png)
+
+## Github
+
+- Name: Mohmj
+- GitHub: https://github.com/Mohm-j
+
 ## Features
 
 - Responsive landing page with a hero section, service highlights, about section, testimonials, call-to-action, and blog cards
@@ -20,12 +33,6 @@ Dentora is a modern dental clinic website built with Next.js and React. It showc
 - Swiper for the testimonials carousel
 - ESLint with Next.js configuration
 
-## Project Structure
-
-- app/ - App Router pages, layout, and global styles
-- components/ - Reusable UI components such as the header, footer, cards, forms, and testimonials
-- data/data.js - Centralized content for navigation, services, testimonials, blog posts, FAQs, and contact details
-- public/images/ - Static images and icons used across the site
 
 ## Getting Started
 
@@ -54,22 +61,7 @@ Dentora is a modern dental clinic website built with Next.js and React. It showc
 - npm run start - Start the production server
 - npm run lint - Run ESLint checks
 
-## Customizing Content
+## Notes
 
-Most of the site content is managed in data/data.js, making it easy to update:
-
-- navigation links
-- services
-- testimonials
-- blog posts
-- FAQs
-- contact information
-
-## Screenshot
-
-![Dentora website preview](public/Screenshot.png)
-
-## Author
-
-- Name: Mohmj
-- GitHub: https://github.com/Mohm-j
+- The project is currently built with static data and does not use any backend API.
+- Most content is rendered via reusable components and data-driven arrays in `data/data.js`.
